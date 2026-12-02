@@ -19,7 +19,7 @@ body {
 
 body {
   background-color: var(--site-bkg);
-  p, h1 {
+  p, h1, h2, h3 {
     color: var(--site-text);
   }
 }
@@ -120,4 +120,7 @@ nav > a,
 .columns-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+}
+.post {
+  text-justify: inter-word;
 }
